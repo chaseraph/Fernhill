@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Is Fern Hill Road Flooded?</title>
+    <style>
+        /* Solarized color palette */
+        :root {
+            --base03: #002b36;
+            --base02: #073642;
+            --base1: #93a1a1;
+            --blue: #268bd2;
+            --violet: #6c71c4;
+        }
+
+        body {
+            background-color: var(--base03);
+            color: var(--base1);
+            font-family: sans-serif;
+            text-align: center;
+            margin: 0;
+            padding: 2em;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            font-size: 4em;
+            margin: 0.5em 0;
+        }
+
+        /*
+         To change the status, change the class on the <body> tag.
+         - For "No", use class="status-no"
+         - For "Yes", use class="status-yes"
+        */
+
+        .status-no .status-text::before {
+            content: "No";
+            color: var(--violet);
+        }
+
+        .status-yes .status-text::before {
+            content: "Yes";
+            color: var(--blue);
+        }
+
+        .image-container {
+            margin: 2em 0;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            border: 2px solid var(--base02);
+        }
+
+        .caption {
+            margin-top: 0.5em;
+            font-style: italic;
+        }
+
+        footer {
+            margin-top: 3em;
+            font-size: 0.9em;
+        }
+
+        footer a {
+            color: var(--base1);
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<!--
+  EDITING INSTRUCTIONS:
+  To change the status of the road, find this <body> tag.
+  If the road is NOT flooded, the class should be "status-no".
+  If the road IS flooded, change the class to "status-yes".
+-->
+<body class="status-no">
+
+    <div class="container">
+        <h1 class="status-text"></h1>
+
+        <div class="image-container">
+            <img src="https://tripcheck.com/RoadCams/cams/Fern%20Hill%20Rd%20at%20Taylor%20Way_pid4523.jpg?rand=1754548745455" alt="Fern Hill Road at Taylor Way">
+            <p class="caption">see for yourself</p>
+        </div>
+
+        <footer>
+            <p>Created by <a href="http://newsinthegrove.com" target="_blank" rel="noopener noreferrer">News in the Grove</a>.</p>
+            <p>Road camera provided by <a href="http://tripcheck.com" target="_blank" rel="noopener noreferrer">TripCheck</a>.</p>
+        </footer>
+    </div>
+
+</body>
+</html>
